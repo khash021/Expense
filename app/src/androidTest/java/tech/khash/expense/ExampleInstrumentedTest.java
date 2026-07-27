@@ -1,4 +1,4 @@
-package tech.khash.expense;
+package xyz.khash.expense;
 
 import android.content.Context;
 

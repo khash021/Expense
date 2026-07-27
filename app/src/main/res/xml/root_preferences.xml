@@ -35,6 +35,14 @@
             app:defaultValue="350"
             />
 
+        <EditTextPreference
+            app:key="@string/settings_conversion_rate_key"
+            app:title="@string/conversion_rate"
+            app:useSimpleSummaryProvider="true"
+            android:inputType="numberDecimal"
+            app:defaultValue="1.0"
+            />
+
     </PreferenceCategory>
 
 
