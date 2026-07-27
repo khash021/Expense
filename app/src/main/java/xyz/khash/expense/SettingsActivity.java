@@ -7,7 +7,9 @@ import android.widget.EditText;
 import androidx.annotation.NonNull;
 import androidx.appcompat.app.ActionBar;
 import androidx.appcompat.app.AppCompatActivity;
+import androidx.appcompat.app.AppCompatDelegate;
 import androidx.preference.EditTextPreference;
+import androidx.preference.ListPreference;
 import androidx.preference.PreferenceFragmentCompat;
 
 public class SettingsActivity extends AppCompatActivity {
@@ -54,6 +56,28 @@ public class SettingsActivity extends AppCompatActivity {
                     editText.setInputType(InputType.TYPE_NUMBER_FLAG_DECIMAL);
                 }
             });
+
+            ListPreference themePref = findPreference(getString(R.string.settings_theme_key));
+            if (themePref != null) {
+                themePref.setOnPreferenceChangeListener((preference, newValue) -> {
+                    applyTheme((String) newValue);
+                    return true;
+                });
+            }
+        }
+
+        private void applyTheme(String theme) {
+            switch (theme) {
+                case "light":
+                    AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_NO);
+                    break;
+                case "dark":
+                    AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_YES);
+                    break;
+                default:
+                    AppCompatDelegate.setDefaultNightMode(AppCompatDelegate.MODE_NIGHT_FOLLOW_SYSTEM);
+                    break;
+            }
         }
     }
 }

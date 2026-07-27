@@ -19,6 +19,10 @@ import xyz.khash.expense.util.CommonUtil;
 import xyz.khash.expense.util.DialogUtil;
 import xyz.khash.expense.util.RealmUtil;
 
+//TODO: add separator for week
+//TODO paginate
+// TODO: swipe to delete (with undo in snack) - clicking will open in edit mode
+//TODO: filters? (type, date, amount, week, etc)
 public class ExpenseListActivity extends BaseActivity implements ExpenseEntityRecyclerAdapter.ListClickListener {
 
     private ArrayList<ExpenseEntity> expenseEntities;

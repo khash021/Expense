@@ -52,6 +52,13 @@ import xyz.khash.expense.util.RealmUtil;
 import xyz.khash.expense.util.SharedPreferencesUtil;
 import xyz.khash.expense.util.ViewUtil;
 
+//TODO: add settings option for password/biometric guard for entry
+//TODO: Add a section for non-week related notes (optional category and description and price). with an easy access list and easy edit and swipe to delete
+//TODO: potentially add annual categories for quick overview
+// TODO: visibility option for expense type (both in the UI and add menu)
+// TODO: dynamic addition/deletion of categories????
+// Export/import functionality (import has priority)
+
 public class MainActivity extends BaseActivity implements View.OnClickListener,
         SpeedDialView.OnActionSelectedListener, DialogUtil.ShowDeleteDatabaseConfirmationDialog.DeleteDialogListener {
 
@@ -147,44 +154,49 @@ public class MainActivity extends BaseActivity implements View.OnClickListener,
         fab.addActionItem(
                 new SpeedDialActionItem.Builder(R.id.fab_create_other, R.drawable.ic_other_white)
                         .setFabBackgroundColor(ContextCompat.getColor(this, R.color.colorAccentQuinary))
+                        .setFabImageTintColor(ContextCompat.getColor(this, R.color.white))
                         .setLabel(getString(R.string.expense_type_other))
                         .setLabelClickable(true).create());
 
         fab.addActionItem(
                 new SpeedDialActionItem.Builder(R.id.fab_create_gear, R.drawable.ic_gear_white)
                         .setFabBackgroundColor(ContextCompat.getColor(this, R.color.colorAccentQuinary))
+                        .setFabImageTintColor(ContextCompat.getColor(this, R.color.white))
                         .setLabel(getString(R.string.expense_type_gear))
                         .setLabelClickable(true).create());
 
         fab.addActionItem(
                 new SpeedDialActionItem.Builder(R.id.fab_create_accommodation, R.drawable.ic_accomm_white)
                         .setFabBackgroundColor(ContextCompat.getColor(this, R.color.colorAccentQuinary))
+                        .setFabImageTintColor(ContextCompat.getColor(this, R.color.white))
                         .setLabel(getString(R.string.expense_type_accommodation))
                         .setLabelClickable(true).create());
 
         fab.addActionItem(
                 new SpeedDialActionItem.Builder(R.id.fab_create_gas, R.drawable.ic_gas_white)
                         .setFabBackgroundColor(ContextCompat.getColor(this, R.color.colorAccentQuinary))
+                        .setFabImageTintColor(ContextCompat.getColor(this, R.color.white))
                         .setLabel(getString(R.string.expense_type_gas))
                         .setLabelClickable(true).create());
         fab.addActionItem(
                 new SpeedDialActionItem.Builder(R.id.fab_create_weed, R.drawable.ic_weed_white)
                         .setFabBackgroundColor(ContextCompat.getColor(this, R.color.colorAccentQuinary))
+                        .setFabImageTintColor(ContextCompat.getColor(this, R.color.white))
                         .setLabel(getString(R.string.expense_type_weed))
                         .setLabelClickable(true).create());
 
         fab.addActionItem(
                 new SpeedDialActionItem.Builder(R.id.fab_create_alcohol, R.drawable.ic_alcohol_white)
                         .setFabBackgroundColor(ContextCompat.getColor(this, R.color.colorAccentQuinary))
+                        .setFabImageTintColor(ContextCompat.getColor(this, R.color.white))
                         .setLabel(getString(R.string.expense_type_alcohol))
                         .setLabelClickable(true).create());
 
         fab.addActionItem(
                 new SpeedDialActionItem.Builder(R.id.fab_create_food, R.drawable.ic_food_white)
                         .setFabBackgroundColor(ContextCompat.getColor(this, R.color.colorAccentQuinary))
+                        .setFabImageTintColor(ContextCompat.getColor(this, R.color.white))
                         .setLabel(getString(R.string.expense_type_food))
-                        //.setLabelColor(ContextCompat.getColor(getContext(), R.color.default_text_color))
-                        //.setLabelBackgroundColor(ContextCompat.getColor(getContext(), R.color.white))
                         .setLabelClickable(true).create());
 
         overlayView.setOnClickListener(this);

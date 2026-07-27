@@ -27,6 +27,8 @@ import xyz.khash.expense.util.DialogUtil;
 import xyz.khash.expense.util.RealmUtil;
 import xyz.khash.expense.util.SharedPreferencesUtil;
 
+//TODO: add toolbar with back, save, delet (it edit)
+//TODO: add delete option in edit mode (with snackbar and undo button)
 public class AddNewExpenseActivity extends BaseActivity implements View.OnClickListener,
         DialogUtil.ExpenseTypeDialog.ExpenseTypeDialogListener {
 

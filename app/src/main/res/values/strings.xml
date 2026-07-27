@@ -102,6 +102,11 @@
     <string name="settings_weekly_budget_key" translatable="false">settings_weekly_budget</string>
     <string name="settings_weekly_allowance_key" translatable="false">settings_weekly_allowance_key</string>
     <string name="settings_conversion_rate_key" translatable="false">settings_conversion_rate_key</string>
+    <string name="settings_theme_key" translatable="false">settings_theme</string>
+    <string name="settings_theme_title">Theme</string>
+    <string name="theme_system">System default</string>
+    <string name="theme_light">Light</string>
+    <string name="theme_dark">Dark</string>
     <string name="january">January</string>
 
 
